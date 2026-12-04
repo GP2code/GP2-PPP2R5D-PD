@@ -8,7 +8,8 @@
 
 ## Summary
 
-This is the online repository for ancestry-specific burden testing using SKAT-O analysis for single gene **PPP2R5D**.
+This is the online repository for the manuscript entitled **"​PPP2R5D in Parkinson’s Disease: results from a large global multi-ancestry analysis
+"** focused on ancestry-specific burden testing using SKAT-O analysis for single gene *PPP2R5D*.
 
 ## Data statement
 Data used in the preparation of this article were obtained from the Global Parkinson’s Genetics Program (GP2; https://gp2.org).
